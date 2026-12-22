@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.5 - 2026-12-21
+
+- Rebuilt all three `.fbmod` files for the December 10, 2026 title update. Same edits as 1.1.4;
+  no functional changes; EA did not change those render settings.
+
 ## 1.1.4 - 2026-11-20
 
 - Rebuilt all three `.fbmod` files for the November 17, 2026 title update. The update did not
